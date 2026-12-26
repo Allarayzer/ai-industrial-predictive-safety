@@ -1,5 +1,7 @@
 # Flow5 R2 · Two alarm rules on one simulated turbofan
 
+[Download MP4 · 30 s · 1080p](https://github.com/Allarayzer/ai-industrial-predictive-safety/releases/download/flow5-r2/Flow5_Final_2026-12-26_0001-0900.mp4) · [Download Blender ZIP · 48.4 MB](https://github.com/Allarayzer/ai-industrial-predictive-safety/releases/download/flow5-r2/Flow5_R2.zip) · [Release notes and checksums](https://github.com/Allarayzer/ai-industrial-predictive-safety/releases/tag/flow5-r2)
+
 **At 17.8 seconds, one alarm is on and the other is off.** Both rules see the same three channel scores for engine 008. Equal averages them, giving 0.430, below its cutoff of 0.4424. Fitted gives all its weight to the neural channel in this run. Its score of 0.594 exceeds its own cutoff of 0.5143.
 
 This 30-second Blender replay follows 150 cycles from NASA C-MAPSS FD001. It illustrates how channel weights and thresholds affect a decision on one trajectory. It cannot establish which rule performs better across engines.

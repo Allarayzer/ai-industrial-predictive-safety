@@ -24,6 +24,8 @@ certification claims.
 
 ## Flow5 · Two alarm rules on one simulated engine
 
+[Download MP4 · 30 s · 1080p](https://github.com/Allarayzer/ai-industrial-predictive-safety/releases/download/flow5-r2/Flow5_Final_2026-12-26_0001-0900.mp4) · [Download Blender ZIP · 48.4 MB](https://github.com/Allarayzer/ai-industrial-predictive-safety/releases/download/flow5-r2/Flow5_R2.zip) · [Release notes and checksums](https://github.com/Allarayzer/ai-industrial-predictive-safety/releases/tag/flow5-r2)
+
 At cycle 90 of NASA C-MAPSS FD001 engine 008, the Equal alarm is off
 and the Fitted alarm is on. The [Flow5 R2 guide](docs/flow5.md)
 shows how the same three signals lead to different decisions, with five
