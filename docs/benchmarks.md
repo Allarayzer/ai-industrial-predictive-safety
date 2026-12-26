@@ -60,7 +60,7 @@ their results. Other historical runners remain subject to the warnings above.
   the reference benchmark; `FD001` is the primary headline result.
   Training trajectories run to failure; operating conditions and fault modes
   vary by subset. There are 21 sensor channels plus three operational settings.
-- **License:** public domain (17 U.S.C. § 105, NASA-produced data).
+- The [NASA catalog entry](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data) lists public access and no specific license. See [NASA Ames PCoE, item 6](https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/) for the dataset citation.
 - **Task:** flag runs in the last `k` cycles of each engine as
   "degrading" vs. normal; report RMSE of remaining useful life
   prediction for the primary quantile.

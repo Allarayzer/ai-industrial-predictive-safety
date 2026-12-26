@@ -22,6 +22,13 @@ These broader architectural proposals are not implementations provided by this
 Python library. This is research software, without field-validation or safety
 certification claims.
 
+## Flow5 · Two alarm rules on one simulated engine
+
+At cycle 90 of NASA C-MAPSS FD001 engine 008, the Equal alarm is off
+and the Fitted alarm is on. The [Flow5 R2 guide](docs/flow5.md)
+shows how the same three signals lead to different decisions, with five
+checkpoints from the 30-second Blender replay.
+
 ## Features
 - **Multi-family feature extractors** for multivariate sensor streams:
   statistical moments, crest factor, rolling-window aggregations, and
@@ -171,7 +178,7 @@ Maintained runners produce new validation runs, not replacements for frozen refe
 
 | Dataset | Source | License / terms | Access |
 |---|---|---|---|
-| NASA C-MAPSS (FD001–FD004) | NASA Prognostics Data Repository (Saxena et al., 2008) | US public domain | `benchmarks/download_cmapss.py` |
+| NASA C-MAPSS (FD001–FD004) | [NASA Ames PCoE](https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/) (Saxena & Goebel, 2008) | [Public access, license unspecified](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data) | `benchmarks/download_cmapss.py` |
 | CWRU Bearing | Case Western Reserve University Bearing Data Center | Free for academic use with citation | `benchmarks/download_cwru.py` |
 | Bosch CNC Machining | github.com/boschresearch/CNC_Machining (Tnani, Feil & Diepold, 2022) | CC-BY-4.0 | see `docs/benchmarks.md` |
 
