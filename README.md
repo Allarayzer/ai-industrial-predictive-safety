@@ -26,6 +26,8 @@ certification claims.
 
 https://github.com/user-attachments/assets/db06718a-5e7a-4319-976b-f26267fbcbcd
 
+**Cite the Flow5 R2 visualization** · [DOI 10.5281/zenodo.25671664](https://doi.org/10.5281/zenodo.25671664)
+
 [Download MP4 · 30 s · 1080p](https://github.com/Allarayzer/ai-industrial-predictive-safety/releases/download/flow5-r2/Flow5_Final_2026-12-26_0001-0900.mp4) · [Download Blender ZIP · 48.4 MB](https://github.com/Allarayzer/ai-industrial-predictive-safety/releases/download/flow5-r2/Flow5_R2.zip) · [Release notes and checksums](https://github.com/Allarayzer/ai-industrial-predictive-safety/releases/tag/flow5-r2)
 
 At cycle 90 of NASA C-MAPSS FD001 engine 008, the Equal alarm is off
